@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ชั้นหนังสือหมึกดำ</title>
+<meta name="claude:search" content="เว็บจัดแสดงหนังสือวรรณกรรมคลาสสิก 12 เล่ม ปกวาดใหม่เป็นลายเส้นมังงะขาวดำ มีสกรีนโทน เส้นความเร็ว และกรอบช่องการ์ตูน ค้นหาจากชื่อ ผู้แต่ง หรือแนวเรื่อง กรองตามแนว เรียงตามปี กดปกเพื่ออ่านเรื่องย่อ และบันทึกเล่มที่อยากอ่าน คล้ายหน้าร้านหนังสือการ์ตูนหรือแค็ตตาล็อกห้องสมุด">
+<meta name="description" content="ชั้นหนังสือหมึกดำ: วรรณกรรมคลาสสิก 12 เล่ม ปกวาดใหม่สไตล์ลายเส้นมังงะ ค้นหาตามชื่อ ผู้แต่ง แนวเรื่อง พร้อมเรื่องย่อภาษาไทยและลิงก์อ่านต่อ">
+<meta name="keywords" content="หนังสือ, วรรณกรรมคลาสสิก, มังงะ, ลายเส้น, แนะนำหนังสือ, ไซอิ๋ว, แฟรงเกนสไตน์, เชอร์ล็อก โฮมส์, manga, classic books">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://drewsama1122.github.io/MangaBookshelf/">
+<meta property="og:url" content="https://drewsama1122.github.io/MangaBookshelf/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ชั้นหนังสือหมึกดำ">
+<meta property="og:description" content="วรรณกรรมคลาสสิก 12 เล่ม ปกวาดใหม่สไตล์ลายเส้นมังงะ ค้นหาได้ทันที">
+<meta property="og:locale" content="th_TH">
+<meta name="theme-color" content="#121212">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Kanit:wght@500;700;800&family=Sarabun:wght@400;600&family=Sriracha&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#121212,#f1f1f1);--red:light-dark(#e3122d,#ff4257);--mute:light-dark(#555,#b8b8b8);--soft:light-dark(#f1f1f1,#1c1c1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Sarabun,"Noto Sans Thai",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Kanit,"Noto Sans Thai",Tahoma,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+
+/* แถบบน */
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:4px solid var(--ink);padding:10px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px Kanit,sans-serif}
+.logo svg{width:40px;height:40px}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;font:600 16px Kanit,sans-serif;padding:10px 14px;border:3px solid transparent}
+nav a:hover{border-color:var(--ink)}
+
+/* หน้าแรก */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:22px;align-items:stretch}
+.panel{border:4px solid var(--ink);background:var(--paper);box-shadow:8px 8px 0 var(--ink);position:relative;overflow:hidden}
+.intro{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:18px;justify-content:center}
+.intro h1{font-size:clamp(40px,6vw,58px);font-weight:800}
+.intro p{margin:0;max-width:34em}
+.nw{display:inline-block}
+.search{display:flex;gap:0;border:4px solid var(--ink);box-shadow:5px 5px 0 var(--red)}
+.search input{flex:1;border:0;padding:12px 14px;font-size:18px;background:var(--paper);min-height:52px}
+.search input:focus-visible{outline:none;background:var(--soft)}
+.search button{border:0;border-left:4px solid var(--ink);background:var(--ink);color:var(--paper);font:700 18px Kanit,sans-serif;padding:0 22px;cursor:pointer;min-height:52px}
+.hint{font-size:14px;color:var(--mute)}
+kbd{border:2px solid var(--ink);border-bottom-width:4px;padding:0 6px;font:700 13px Kanit,sans-serif}
+.art{min-height:340px}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.bubble{position:relative;background:var(--paper);border:3px solid var(--ink);border-radius:28px;padding:12px 18px;font:20px/1.35 Sriracha,cursive}
+.bubble::after{content:"";position:absolute;left:34px;bottom:-19px;width:26px;height:20px;background:var(--paper);border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:skewX(-35deg);clip-path:polygon(0 0,100% 0,100% 100%)}
+.art .bubble{position:absolute;top:18px;left:18px;max-width:60%}
+
+/* ลายพื้นมังงะ */
+.burst::before,.tone::before,.hatch::before,.lines::before{content:"";position:absolute;inset:0;pointer-events:none}
+.burst::before{background:repeating-conic-gradient(from 0deg at var(--x,50%) var(--y,44%),var(--ink) 0 .7deg,transparent .7deg 5deg);-webkit-mask:radial-gradient(circle at var(--x,50%) var(--y,44%),transparent 24%,#000 64%);mask:radial-gradient(circle at var(--x,50%) var(--y,44%),transparent 24%,#000 64%)}
+.tone::before{background:radial-gradient(var(--ink) 1.3px,transparent 1.7px) 0 0/7px 7px;-webkit-mask:linear-gradient(#000,transparent 78%);mask:linear-gradient(#000,transparent 78%)}
+.hatch::before{background:repeating-linear-gradient(-45deg,var(--ink) 0 1.5px,transparent 1.5px 8px);-webkit-mask:radial-gradient(circle at 50% 44%,transparent 30%,#000 74%);mask:radial-gradient(circle at 50% 44%,transparent 30%,#000 74%)}
+.lines::before{background:repeating-linear-gradient(0deg,var(--ink) 0 1.3px,transparent 1.3px 9px);-webkit-mask:linear-gradient(90deg,#000,transparent 34%,transparent 66%,#000);mask:linear-gradient(90deg,#000,transparent 34%,transparent 66%,#000)}
+
+/* คลาสในภาพ SVG */
+.pk{fill:var(--ink)}.pp{fill:var(--paper)}.pr{fill:var(--red)}
+.pw{fill:var(--paper);stroke:var(--ink);stroke-width:5;stroke-linejoin:round}
+.pt{fill:url(#tone);stroke:var(--ink);stroke-width:4;stroke-linejoin:round}
+.ln{fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.lt{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round;opacity:.55}
+.lr{fill:none;stroke:var(--red);stroke-width:7;stroke-linecap:round}
+.ct{fill:var(--paper);font-family:Kanit,sans-serif;font-weight:800;text-anchor:middle}
+.ce{fill:var(--paper);font-family:Sarabun,sans-serif;font-size:15px;text-anchor:middle;opacity:.85}
+.cg{fill:var(--paper);font-family:Kanit,sans-serif;font-weight:700;font-size:16px}
+.sfx{font-family:"Dela Gothic One",Kanit,sans-serif;fill:var(--ink);stroke:var(--paper);stroke-width:8px;paint-order:stroke;stroke-linejoin:round}
+
+/* ชั้นหนังสือ */
+.head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:4px solid var(--ink);padding-bottom:14px;margin-bottom:18px}
+.head h2{font-size:clamp(32px,4.5vw,46px);font-weight:800}
+#count{margin:0;color:var(--mute)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:24px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:3px solid var(--ink);background:var(--paper);padding:8px 14px;min-height:44px;font:600 16px Kanit,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.chip.saved[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+label.sort{display:flex;align-items:center;gap:8px;font:600 16px Kanit,sans-serif}
+select{border:3px solid var(--ink);background:var(--paper);padding:8px 10px;min-height:44px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:28px 22px}
+.card{position:relative;display:flex;flex-direction:column;gap:4px}
+.card .open{display:block;padding:0;border:0;background:none;cursor:pointer;text-align:left}
+.cover{position:relative;aspect-ratio:3/4;border:4px solid var(--ink);background:var(--paper);overflow:hidden;box-shadow:6px 6px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.cover svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.card .open:hover .cover,.card .open:focus-visible .cover{transform:translate(-3px,-3px) rotate(-1.2deg);box-shadow:10px 10px 0 var(--red)}
+.card h3{font-size:19px;font-weight:700;margin-top:12px;line-height:1.2}
+.card p{margin:0;font-size:14px;color:var(--mute);line-height:1.4}
+.mark{position:absolute;top:8px;right:8px;width:44px;height:44px;border:3px solid var(--ink);background:var(--paper);display:grid;place-items:center;cursor:pointer;padding:0;z-index:1}
+.mark svg{width:20px;height:24px}
+.mark path{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}
+.mark[aria-pressed=true]{background:var(--red);border-color:var(--ink)}
+.mark[aria-pressed=true] path{fill:#fff;stroke:#fff}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tag{font:600 13px Kanit,sans-serif;border:2px solid var(--ink);padding:0 7px}
+.empty{display:none;max-width:520px;margin:30px auto;text-align:center}
+.empty .bubble{display:inline-block;margin-bottom:28px}
+.btn{border:3px solid var(--ink);background:var(--ink);color:var(--paper);font:700 17px Kanit,sans-serif;padding:10px 18px;min-height:46px;cursor:pointer;box-shadow:4px 4px 0 var(--red)}
+.btn.ghost{background:var(--paper);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--red)}
+
+/* เล่มแนะนำ: หน้ามังงะ 3 ช่อง */
+.pick{background:var(--ink);color:var(--paper)}
+.pick h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:22px}
+.page{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);grid-template-rows:auto auto;gap:14px;background:var(--paper);color:var(--ink);padding:14px;border:4px solid var(--paper)}
+.page>div{border:4px solid var(--ink);position:relative;overflow:hidden}
+#pickCover{grid-row:span 2;aspect-ratio:3/4;border:0;align-self:start}
+#pickCover .cover{box-shadow:none;height:100%}
+.ptext{padding:22px 22px 26px;clip-path:polygon(0 0,100% 0,100% 100%,0 92%)}
+.ptext h3{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+.ptext .meta{margin:6px 0 16px;color:var(--mute)}
+.ptext .bubble{font-size:18px}
+.pwhy{padding:22px;display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+.pwhy p{margin:0;font-size:17px}
+.pwhy strong{font-family:Kanit,sans-serif;color:var(--red)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+
+/* เกี่ยวกับ */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:22px}
+.about h2{grid-column:1/-1;font-size:clamp(32px,4.5vw,46px)}
+.about .panel{padding:20px;box-shadow:6px 6px 0 var(--ink)}
+.about h3{font-size:22px;margin-bottom:8px}
+.about p{margin:0}
+footer{background:var(--ink);color:var(--paper);font-size:15px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+footer p{margin:0;max-width:60em}
+
+/* กล่องรายละเอียด */
+dialog{border:4px solid var(--ink);padding:0;max-width:min(860px,calc(100vw - 24px));width:100%;background:var(--paper);color:var(--ink);box-shadow:10px 10px 0 var(--red)}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+.dl{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px;padding:24px}
+.dl h3{font-size:clamp(28px,4vw,38px);font-weight:800;margin:4px 0}
+.dl p{margin:0 0 12px}
+#dMeta,#dEn{color:var(--mute)}
+#dWhy{margin:8px 0 30px;font-size:18px}
+#dLinks{display:flex;gap:16px;flex-wrap:wrap}
+#dLinks a{font:600 16px Kanit,sans-serif}
+#close{position:absolute;top:8px;right:8px;width:44px;height:44px;border:3px solid var(--ink);background:var(--paper);font:700 22px Kanit,sans-serif;cursor:pointer}
+
+@media(max-width:860px){.hero,.page,.about{grid-template-columns:minmax(0,1fr)}.art{min-height:300px}#pickCover{grid-row:auto;max-width:300px;width:100%;justify-self:center}.ptext{clip-path:none}}
+@media(max-width:600px){.dl{grid-template-columns:minmax(0,1fr)}.dl .cover{max-width:220px}.grid{grid-template-columns:repeat(auto-fill,minmax(146px,1fr));gap:24px 16px}.card h3{font-size:17px}nav a{padding:8px 10px}header{position:static}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.card .open:hover .cover,.card .open:focus-visible .cover{transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="tone" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" class="pp"/><circle cx="4" cy="4" r="1.8" class="pk"/></pattern>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="ชั้นหนังสือหมึกดำ หน้าแรก">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" class="pk"/><path d="M20 28c-4-2-8-2-11-1V12c3-1 7-1 11 1zM20 28c4-2 8-2 11-1V12c-3-1-7-1-11 1z" class="pp"/><path d="M20 13v15" style="stroke:var(--ink);stroke-width:2"/></svg>
+      ชั้นหนังสือหมึกดำ
+    </a>
+    <nav aria-label="เมนูหลัก"><a href="#shelf">ชั้นหนังสือ</a><a href="#pick">เล่มแนะนำ</a><a href="#about">เกี่ยวกับ</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="band">
+  <div class="wrap hero">
+    <div class="panel intro">
+      <h1><span class="nw">ชั้นหนังสือ</span><span class="nw">หมึกดำ</span></h1>
+      <p>วรรณกรรมคลาสสิก 12 เล่มจากทั่วโลก วาดปกใหม่เป็นลายเส้นมังงะ ค้นหาจากชื่อไทย ชื่อเดิม ผู้แต่ง หรือแนวเรื่อง แล้วกดที่ปกเพื่ออ่านเรื่องย่อ</p>
+      <form class="search" id="sform" role="search">
+        <label for="q" class="vh" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">ค้นหาหนังสือ</label>
+        <input id="q" name="q" type="search" placeholder="เช่น ไซอิ๋ว, Verne, สยองขวัญ" autocomplete="off">
+        <button type="submit">ค้นหา</button>
+      </form>
+      <p class="hint">กด <kbd>/</kbd> เพื่อค้นหาได้ทุกเมื่อ · กดลูกศรซ้ายขวาเพื่อพลิกเล่มในหน้ารายละเอียด</p>
+    </div>
+    <div class="panel art burst" style="--x:52%;--y:52%">
+      <svg viewBox="0 0 600 480" preserveAspectRatio="xMidYMid slice" aria-label="ภาพลายเส้น หนังสือเปิดกลางเส้นความเร็ว มีหน้ากระดาษปลิว">
+        <g transform="translate(60 380) rotate(-4)">
+          <rect x="0" y="10" width="150" height="26" class="pw"/><rect x="10" y="-16" width="132" height="26" class="pt"/><rect x="-6" y="-42" width="140" height="26" class="pw"/>
+          <path d="M18 23h40M28-3h30M12-29h50" class="ln"/>
+        </g>
+        <g transform="translate(0 6)">
+          <path d="M300 392C240 362 150 362 80 384L80 172C150 150 240 152 300 180Z" class="pw" transform="translate(-6 10)"/>
+          <path d="M300 392C360 362 450 362 520 384L520 172C450 150 360 152 300 180Z" class="pw" transform="translate(6 10)"/>
+          <path d="M300 380C240 350 150 350 80 372L80 160C150 138 240 140 300 168Z" class="pw"/>
+          <path d="M300 380C360 350 450 350 520 372L520 160C450 138 360 140 300 168Z" class="pw"/>
+          <path d="M282 172C290 175 296 177 300 180L300 380C296 377 290 375 282 372Z" class="pt"/>
+          <path d="M106 196C160 182 230 184 278 202M106 224C160 210 230 212 278 230M106 252C160 238 230 240 278 258M106 280C160 266 210 268 250 280M106 308C160 294 230 296 278 314M106 336C150 324 200 326 240 334" class="lt"/>
+          <path d="M322 202C370 184 440 182 494 196M322 230C370 212 440 210 494 224M350 258C390 244 440 242 494 252M322 286C370 268 440 266 494 280M322 314C370 296 440 294 494 308" class="lt"/>
+          <rect x="132" y="232" width="110" height="70" class="pt" transform="rotate(4 187 267)"/>
+          <path d="M300 378l-14 74 14-12 14 12z" class="pr"/>
+        </g>
+        <g transform="translate(408 70) rotate(18)"><rect width="92" height="118" class="pw"/><path d="M14 24h62M14 44h62M14 64h44M14 84h58" class="lt"/></g>
+        <g transform="translate(470 196) rotate(-14)"><rect width="66" height="86" class="pw"/><path d="M10 18h44M10 34h44M10 50h30" class="lt"/></g>
+        <path d="M380 92l-46 10M384 120l-60 4M392 148l-40 0M452 300l-36 22M486 302l-30 34" class="ln"/>
+        <path d="M120 96l8 22 22 8-22 8-8 22-8-22-22-8 22-8z" class="pk"/>
+        <path d="M548 120l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" class="pr"/>
+        <text x="372" y="452" font-size="58" class="sfx" transform="rotate(-8 372 452)">パラッ</text>
+      </svg>
+      <div class="bubble">วันนี้อ่านเล่มไหนดี?</div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="shelf">
+  <div class="wrap">
+    <div class="head"><h2>ชั้นหนังสือ</h2><p id="count" aria-live="polite">แสดง 12 เล่ม</p></div>
+    <div class="tools">
+      <div class="chips" id="chips" role="group" aria-label="กรองตามแนว"></div>
+      <label class="sort" for="sort">เรียง
+        <select id="sort"><option value="th">ชื่อ ก–ฮ</option><option value="old">ปีเก่า → ใหม่</option><option value="new">ปีใหม่ → เก่า</option></select>
+      </label>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty"><div class="bubble" id="emptyMsg">ไม่เจอเล่มที่ค้นหา</div><br><button class="btn" id="clear" type="button">ล้างการค้นหา</button></div>
+  </div>
+</section>
+
+<section class="band pick" id="pick">
+  <div class="wrap">
+    <h2>เล่มแนะนำ</h2>
+    <div class="page">
+      <div id="pickCover"></div>
+      <div class="ptext"><h3 id="pTitle">ไซอิ๋ว</h3><p class="meta" id="pMeta"></p><div class="bubble" id="pSyn"></div></div>
+      <div class="pwhy"><p id="pWhy"></p><div class="row"><button class="btn" id="pOpen" type="button">ดูรายละเอียด</button><button class="btn ghost" id="reroll" type="button">สุ่มเล่มอื่น</button></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <h2>เกี่ยวกับชั้นนี้</h2>
+    <div class="panel"><h3>ค้นหา</h3><p>พิมพ์ชื่อไทย ชื่อภาษาเดิม ชื่อผู้แต่ง ประเทศ หรือแนวเรื่อง ผลจะกรองทันทีที่พิมพ์</p></div>
+    <div class="panel"><h3>บันทึกเล่มที่อยากอ่าน</h3><p>กดที่ป้ายมุมขวาบนของปก แล้วเลือก "ที่บันทึกไว้" เพื่อดูเฉพาะเล่มเหล่านั้น เก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น</p></div>
+    <div class="panel"><h3>อ่านต่อ</h3><p>ในหน้ารายละเอียดมีลิงก์ไปบทความ Wikipedia และค้นฉบับอ่านฟรีใน Project Gutenberg (ถ้ามี)</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <p>รายการหนังสือเป็นชุดตัวอย่าง: วรรณกรรมคลาสสิกจริง 12 เล่ม เรื่องย่อเขียนสั้น ๆ เพื่อแนะนำ ปกทุกเล่มวาดใหม่ด้วยโค้ด ไม่ใช่ปกของสำนักพิมพ์ใด</p>
+    <p>ชั้นหนังสือหมึกดำ</p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+  <div class="dl">
+    <div id="dCover"></div>
+    <div>
+      <p id="dMeta"></p>
+      <h3 id="dTitle"></h3>
+      <p id="dEn"></p>
+      <p id="dSyn"></p>
+      <div class="bubble" id="dWhy"></div>
+      <p id="dLinks"></p>
+      <div class="row"><button class="btn ghost" id="prev" type="button">ก่อนหน้า</button><button class="btn" id="save" type="button" aria-pressed="false">บันทึกไว้อ่าน</button><button class="btn ghost" id="next" type="button">ถัดไป</button></div>
+    </div>
+  </div>
+  <button id="close" type="button" aria-label="ปิด">×</button>
+</dialog>
+
+<script>
+{
+// ข้อมูลหนังสือ · t = บรรทัดชื่อบนปก · m = ภาพบนปก · p = ลายพื้น · a = แต้มแดง (sun วงกลม / bar แถบเฉียง)
+const BOOKS = [
+  {id:"frankenstein", th:"แฟรงเกนสไตน์", t:["แฟรงเกน","สไตน์"], en:"Frankenstein", au:"แมรี เชลลีย์", aen:"Mary Shelley", y:1818, c:"อังกฤษ", g:["สยองขวัญ","ไซไฟ"], m:"bolt", p:"burst", a:"bar", ay:150, wiki:"Frankenstein", gut:"Frankenstein Shelley",
+   s:"วิกเตอร์ แฟรงเกนสไตน์ นักศึกษาวิทยาศาสตร์หนุ่ม ปลุกชีวิตให้ร่างที่ประกอบจากชิ้นส่วนศพ แล้วทิ้งสิ่งที่ตัวเองสร้างไว้ด้วยความหวาดกลัว สิ่งมีชีวิตที่ถูกทอดทิ้งจึงออกตามหาผู้สร้างเพื่อถามว่าตนเกิดมาเพื่ออะไร",
+   w:"มักถูกยกเป็นนิยายวิทยาศาสตร์เรื่องแรก ๆ และตั้งคำถามว่าผู้สร้างต้องรับผิดชอบสิ่งที่ตนสร้างแค่ไหน"},
+  {id:"dracula", th:"แดร็กคิวลา", t:["แดร็กคิวลา"], en:"Dracula", au:"แบรม สโตกเกอร์", aen:"Bram Stoker", y:1897, c:"ไอร์แลนด์", g:["สยองขวัญ"], m:"bat", p:"hatch", a:"sun", ax:200, ay:130, wiki:"Dracula", gut:"Dracula Stoker",
+   s:"โจนาธาน ฮาร์กเกอร์ ทนายหนุ่มชาวอังกฤษ เดินทางไปปราสาทของเคานต์แดร็กคิวลาในทรานซิลเวเนียเพื่อจัดการเรื่องซื้อบ้านในลอนดอน ก่อนจะรู้ว่าเจ้าบ้านคือแวมไพร์ที่กำลังจะข้ามทะเลไปอังกฤษ",
+   w:"เล่าทั้งเรื่องผ่านจดหมายและบันทึกของตัวละครหลายคน อ่านแล้วลุ้นเหมือนแอบเปิดแฟ้มลับ"},
+  {id:"alice", th:"อลิซในแดนมหัศจรรย์", t:["อลิซใน","แดนมหัศจรรย์"], en:"Alice's Adventures in Wonderland", au:"ลูอิส แคร์รอลล์", aen:"Lewis Carroll", y:1865, c:"อังกฤษ", g:["แฟนตาซี"], m:"watch", p:"tone", a:"sun", ax:96, ay:96, wiki:"Alice%27s_Adventures_in_Wonderland", gut:"Alice's Adventures in Wonderland",
+   s:"อลิซวิ่งตามกระต่ายขาวที่ถือนาฬิกาพกจนตกลงไปในโพรง สู่ดินแดนที่ตัวเธอย่อและขยายได้ ได้พบแมวเชเชียร์ที่ยิ้มค้าง คนทำหมวกบ้า และราชินีโพแดงที่ชอบสั่งตัดหัว",
+   w:"เต็มไปด้วยเกมคำและตรรกะกลับหัว สนุกได้ทั้งเด็กและผู้ใหญ่"},
+  {id:"sherlock", th:"การผจญภัยของเชอร์ล็อก โฮมส์", t:["เชอร์ล็อก","โฮมส์"], en:"The Adventures of Sherlock Holmes", au:"อาร์เธอร์ โคนัน ดอยล์", aen:"Arthur Conan Doyle", y:1892, c:"สกอตแลนด์", g:["สืบสวน"], m:"lens", p:"lines", a:"bar", ay:210, wiki:"The_Adventures_of_Sherlock_Holmes", gut:"Adventures of Sherlock Holmes",
+   s:"รวมเรื่องสั้น 12 คดีของนักสืบเชอร์ล็อก โฮมส์ เล่าผ่านสายตาของ ดร.วัตสัน เพื่อนร่วมห้องที่ถนนเบเกอร์ รวมถึงคดีดังอย่าง เรื่องอื้อฉาวในโบฮีเมีย และ แถบลายจุด",
+   w:"จบทีละคดี อ่านก่อนนอนได้พอดี และเห็นวิธีสังเกตรายละเอียดเล็ก ๆ ของโฮมส์ชัดเจน"},
+  {id:"treasure", th:"เกาะมหาสมบัติ", t:["เกาะ","มหาสมบัติ"], en:"Treasure Island", au:"โรเบิร์ต หลุยส์ สตีเวนสัน", aen:"Robert Louis Stevenson", y:1883, c:"สกอตแลนด์", g:["ผจญภัย"], m:"map", p:"burst", a:"sun", ax:230, ay:84, wiki:"Treasure_Island", gut:"Treasure Island Stevenson",
+   s:"จิม ฮอว์กินส์ เด็กหนุ่มลูกเจ้าของโรงเตี๊ยม ได้แผนที่สมบัติของกัปตันฟลินท์ แล้วออกเรือไปตามหา โดยมีลองจอห์น ซิลเวอร์ พ่อครัวขาเดียวที่แท้จริงเป็นหัวหน้าโจรสลัดร่วมเรือไปด้วย",
+   w:"ต้นแบบภาพโจรสลัดที่เรารู้จัก ทั้งแผนที่กากบาท ขาไม้ และนกแก้วบนบ่า"},
+  {id:"nautilus", th:"ใต้ทะเลสองหมื่นโยชน์", t:["ใต้ทะเล","สองหมื่นโยชน์"], en:"Twenty Thousand Leagues Under the Seas", au:"ฌูล แวร์น", aen:"Jules Verne", y:1870, c:"ฝรั่งเศส", g:["ไซไฟ","ผจญภัย"], m:"sub", p:"lines", a:"sun", ax:210, ay:100, wiki:"Twenty_Thousand_Leagues_Under_the_Seas", gut:"Twenty Thousand Leagues Under the Sea Verne",
+   s:"ศาสตราจารย์อาโรนักซ์ออกเรือตามล่าสัตว์ประหลาดในทะเล แต่ตกเรือแล้วถูกพาขึ้นเรือดำน้ำนอติลุสของกัปตันนีโม ได้ท่องโลกใต้ทะเลไปกับชายลึกลับที่ตัดขาดจากแผ่นดิน",
+   w:"บรรยายโลกใต้ทะเลละเอียดเหมือนดูสารคดี ทั้งที่เขียนก่อนเรือดำน้ำจริงจะแพร่หลาย"},
+  {id:"timemachine", th:"เครื่องข้ามเวลา", t:["เครื่อง","ข้ามเวลา"], en:"The Time Machine", au:"เอช. จี. เวลส์", aen:"H. G. Wells", y:1895, c:"อังกฤษ", g:["ไซไฟ"], m:"glass", p:"burst", a:"bar", ay:120, wiki:"The_Time_Machine", gut:"The Time Machine Wells",
+   s:"นักประดิษฐ์ชาวอังกฤษสร้างเครื่องข้ามเวลาไปถึงปี ค.ศ. 802,701 พบว่ามนุษย์แยกเป็นสองเผ่า คือชาวอีลอยผู้อ่อนแอบนพื้นดิน กับชาวมอร์ล็อกที่อาศัยอยู่ใต้ดิน",
+   w:"สั้น อ่านจบได้ในวันเดียว และทำให้คำว่า time machine เป็นที่รู้จักไปทั่ว"},
+  {id:"montecristo", th:"เคานต์แห่งมอนเตคริสโต", t:["เคานต์แห่ง","มอนเตคริสโต"], en:"The Count of Monte Cristo", au:"อเล็กซองดร์ ดูมาส์", aen:"Alexandre Dumas", y:1844, c:"ฝรั่งเศส", g:["ผจญภัย","ดราม่า"], m:"key", p:"hatch", a:"bar", ay:236, wiki:"The_Count_of_Monte_Cristo", gut:"Count of Monte Cristo Dumas",
+   s:"เอ็ดมง ด็องแตส กะลาสีหนุ่มถูกใส่ร้ายจนติดคุกในปราสาทอีฟนาน 14 ปี เมื่อหนีออกมาและได้ขุมสมบัติบนเกาะมอนเตคริสโต เขากลับสู่ปารีสในฐานะท่านเคานต์ผู้ลึกลับ เพื่อเอาคืนคนที่ทำลายชีวิตเขา",
+   w:"นิยายแก้แค้นที่วางแผนซ้อนกันหลายชั้น เป็นต้นแบบของเรื่องแนวล้างแค้นอีกนับไม่ถ้วน"},
+  {id:"journeywest", th:"ไซอิ๋ว", t:["ไซอิ๋ว"], en:"Journey to the West", au:"อู๋ เฉิงเอิน", aen:"Wu Cheng'en", y:1592, yl:"ราว ค.ศ. 1592", c:"จีน", g:["แฟนตาซี","ผจญภัย"], m:"cloud", p:"burst", a:"sun", ax:150, ay:150, wiki:"Journey_to_the_West", gut:"",
+   s:"พระถังซัมจั๋งออกเดินทางจากจีนไปอัญเชิญพระไตรปิฎกที่ชมพูทวีป โดยมีศิษย์สามตน คือซุนหงอคงราชาวานรผู้ซน ตือโป๊ยก่าย และซัวเจ๋ง คอยปราบปีศาจตลอดทางที่ต้องผ่านภัย 81 ครั้ง",
+   w:"ซุนหงอคงคือต้นแบบของตัวละครมังงะชื่อดังหลายตัว รวมถึงโงคูใน Dragon Ball"},
+  {id:"botchan", th:"บตจัง", t:["บตจัง"], en:"Botchan", au:"นัตสึเมะ โซเซกิ", aen:"Natsume Soseki", y:1906, c:"ญี่ปุ่น", g:["ดราม่า"], m:"dango", p:"tone", a:"sun", ax:206, ay:110, wiki:"Botchan", gut:"Botchan Natsume",
+   s:"ชายหนุ่มหัวรั้นจากโตเกียวไปเป็นครูคณิตศาสตร์ที่โรงเรียนมัธยมในเมืองเล็กบนเกาะชิโกกุ ต้องรับมือทั้งนักเรียนขี้แกล้งและครูรุ่นพี่เจ้าเล่ห์ ด้วยความซื่อตรงแบบไม่ยอมใคร",
+   w:"ตลก อ่านง่าย และเป็นนิยายคลาสสิกที่คนญี่ปุ่นรู้จักแทบทุกคน"},
+  {id:"peterpan", th:"ปีเตอร์ แพน", t:["ปีเตอร์","แพน"], en:"Peter and Wendy", au:"เจ. เอ็ม. แบร์รี", aen:"J. M. Barrie", y:1911, c:"สกอตแลนด์", g:["แฟนตาซี"], m:"star", p:"hatch", a:"bar", ay:100, wiki:"Peter_and_Wendy", gut:"Peter Pan Barrie",
+   s:"เวนดี้กับน้องชายสองคนบินตามปีเตอร์ แพน เด็กชายที่ไม่ยอมโต ไปยังเนเวอร์แลนด์ ดินแดนของเด็กหลงทาง นางเงือก และกัปตันฮุกกับเรือโจรสลัด",
+   w:"ฉบับนิยายมีมุมขมขื่นเรื่องการโตเป็นผู้ใหญ่มากกว่าที่หลายคนจำได้จากการ์ตูน"},
+  {id:"oz", th:"พ่อมดแห่งออซ", t:["พ่อมด","แห่งออซ"], en:"The Wonderful Wizard of Oz", au:"แอล. แฟรงก์ บอม", aen:"L. Frank Baum", y:1900, c:"สหรัฐอเมริกา", g:["แฟนตาซี","ผจญภัย"], m:"twister", p:"lines", a:"sun", ax:90, ay:110, wiki:"The_Wonderful_Wizard_of_Oz", gut:"Wonderful Wizard of Oz Baum",
+   s:"พายุทอร์นาโดหอบบ้านของโดโรธีจากแคนซัสไปลงดินแดนออซ เธอเดินตามถนนอิฐเหลืองไปหาพ่อมดที่นครมรกต พร้อมหุ่นไล่กา มนุษย์ดีบุก และสิงโตขี้ขลาด",
+   w:"ในนิยาย รองเท้าวิเศษของโดโรธีเป็นสีเงิน ไม่ใช่สีแดงแบบในภาพยนตร์"}
+];
+
+// ภาพบนปก (จุดกลาง 0,0 · กว้างราว 200)
+const M = {
+  bolt:`<path d="M12-92L-52 8H-4L-30 92L58-22H8L34-92Z" class="pw"/><path d="M12-92L-52 8H-4L-10-12" class="lt"/><path d="M-78 30h22M-72 20v20M-62 22v16M60 40h24M68 30v20M78 32v16" class="ln"/>`,
+  bat:`<path d="M0-12C-8-34-30-34-40-22C-56-38-84-32-96-8C-80-12-70-4-68 8C-56-2-46 2-42 14C-30 2-14 2-8 12L0 2L8 12C14 2 30 2 42 14C46 2 56-2 68 8C70-4 80-12 96-8C84-32 56-38 40-22C30-34 8-34 0-12Z" class="pk"/><path d="M-6-14l-4-12 8 6M6-14l4-12-8 6" class="pk"/><path d="M-60 50l-14 18M-20 60l-6 22M30 58l8 22M66 46l16 16" class="ln"/>`,
+  watch:`<path d="M0-74v-16" class="ln"/><circle cy="-100" r="12" class="pw"/><circle r="70" class="pw"/><circle r="56" class="pt"/><circle r="44" class="pw"/><path d="M0-36v8M0 28v8M-36 0h8M28 0h8M0 0V-26M0 0l18 12" class="ln"/><circle r="5" class="pk"/><path d="M60 -90c20 10 30 30 24 56M74-110c16 6 26 18 30 34" class="ln"/>`,
+  lens:`<path d="M30 30L86 86" style="stroke:var(--ink);stroke-width:22;stroke-linecap:round"/><circle cx="-14" cy="-14" r="62" class="pw"/><circle cx="-14" cy="-14" r="48" class="pt"/><path d="M-46-30c6-18 20-28 36-30" class="lr" style="stroke:var(--paper);stroke-width:9"/><path d="M-90 70c20-6 36-2 50 8" class="ln"/>`,
+  map:`<path d="M-92-64l60-10 60 10 60-10v134l-60 10-60-10-60 10z" class="pw" transform="rotate(-6)"/><path d="M-32-74v134M28-64v134" class="lt" transform="rotate(-6)"/><path d="M-70 40c20-30 50-10 70-40s30-20 46-40" class="ln" style="stroke-dasharray:3 11"/><path d="M36-58l24 24M60-58l-24 24" class="lr"/><path d="M-80-30c10-14 30-16 40-6s-4 26-20 26-26-8-20-20z" class="pt"/>`,
+  sub:`<path d="M-100 0c0-26 60-34 110-34s88 14 88 34-38 34-88 34S-100 26-100 0z" class="pw"/><path d="M-10-34v-26h44l10 26" class="pw"/><path d="M14-60v-20" class="ln"/><circle cx="-50" cy="0" r="10" class="pt"/><circle cx="-14" cy="0" r="10" class="pt"/><circle cx="22" cy="0" r="10" class="pt"/><path d="M98 0l22-22v44z" class="pw"/><path d="M-110 64c20-12 40-12 60 0s40 12 60 0 40-12 60 0 40 12 60 0" class="ln"/><circle cx="-90" cy="-46" r="7" class="pw"/><circle cx="-108" cy="-70" r="5" class="pw"/>`,
+  glass:`<rect x="-62" y="-96" width="124" height="16" class="pk"/><rect x="-62" y="80" width="124" height="16" class="pk"/><path d="M-48-80H48C48-24 8-12 8 0C8 12 48 24 48 80H-48C-48 24-8 12-8 0C-8-12-48-24-48-80Z" class="pw"/><path d="M-30 80c4-26 18-34 30-38 12 4 26 12 30 38z" class="pt"/><path d="M-34-60H34C26-40 8-30 0-24-8-30-26-40-34-60Z" class="pt"/><path d="M0-6v40" class="ln" style="stroke-dasharray:2 7"/><path d="M-56-80v160M56-80v160" class="ln"/>`,
+  key:`<circle cx="-50" cy="0" r="38" class="pw"/><circle cx="-50" cy="0" r="16" class="pt"/><path d="M-12-10H96V10H-12z" class="pw"/><path d="M60 10v24h14V10M84 10v18h12V10" class="pw"/><path d="M-90 -70l-12-18M-50-74v-22M-10-70l12-18" class="ln"/>`,
+  cloud:`<path d="M-104 30c-20 0-24-30-2-36-6-26 26-40 42-22 8-24 46-26 54 0 18-16 48-6 44 18 24-2 34 30 12 40z" class="pw"/><path d="M-70 14c10-10 24-6 24 4M-10 4c12-12 30-6 28 8M44 12c10-8 24-4 22 8" class="ln"/><path d="M-96 -90L100 -30" style="stroke:var(--ink);stroke-width:12;stroke-linecap:round"/><path d="M-96 -90l18 5M82-35.5l18 5.5" class="lr" style="stroke-width:14;stroke-linecap:butt"/><path d="M-110 70c30 10 60 10 90 0M10 76c30 6 60 4 90-8" class="ln"/>`,
+  dango:`<path d="M-80 90L76-86" style="stroke:var(--ink);stroke-width:8;stroke-linecap:round"/><circle cx="-36" cy="40" r="34" class="pw"/><circle cx="2" cy="-2" r="34" class="pt"/><circle cx="40" cy="-44" r="34" class="pw"/><path d="M-70-50c-10-16 6-26-4-42M-46-56c-10-16 6-26-4-42" class="ln"/><path d="M52-62c-6 0-12 4-14 10" class="ln"/>`,
+  star:`<path d="M0-86L22-28H84L34 8L52 68L0 32L-52 68L-34 8L-84-28H-22Z" class="pw"/><path d="M0-56L12-24H44L18-6 28 26 0 8-28 26-18-6-44-24H-12Z" class="pt"/><path d="M60-80l10-4 4-10 4 10 10 4-10 4-4 10-4-10z" class="pk"/><path d="M-96 80c30-8 60-30 70-52M-70 96c30-8 50-24 60-44" class="ln"/>`,
+  twister:`<ellipse cx="0" cy="-74" rx="92" ry="20" class="pw"/><ellipse cx="6" cy="-40" rx="70" ry="17" class="pt"/><ellipse cx="14" cy="-8" rx="50" ry="14" class="pw"/><ellipse cx="18" cy="20" rx="32" ry="11" class="pt"/><ellipse cx="14" cy="44" rx="18" ry="8" class="pw"/><path d="M8 54c-4 14 2 26 10 36" class="ln"/><g transform="translate(-74 30) rotate(-18)"><path d="M-18 0L0-18L18 0V22H-18Z" class="pw"/><rect x="-6" y="8" width="12" height="14" class="pk"/></g>`
+};
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wid = s => [...s].filter(c => !/[ัิ-ฺ็-๎]/.test(c)).length;
+const yr = b => (b.yl || "ค.ศ. " + b.y).replace(/ /g, "\u00a0");
+const GENRES = ["ทั้งหมด", "แฟนตาซี", "ผจญภัย", "สยองขวัญ", "สืบสวน", "ไซไฟ", "ดราม่า", "ที่บันทึกไว้"];
+const KEY = "inkshelf.saved";
+let saved = [];
+try { saved = JSON.parse(localStorage.getItem(KEY) || "[]"); if (!Array.isArray(saved)) saved = []; } catch (e) { saved = []; }
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {} };
+const st = { q: "", g: "ทั้งหมด", sort: "th" };
+let shown = BOOKS.slice(), cur = null, pick = BOOKS.find(b => b.id === "journeywest");
+
+function cover(b) {
+  const two = b.t.length > 1, n = Math.max(...b.t.map(wid));
+  const fs = Math.min(two ? 36 : 48, Math.round(258 / (n * 0.62)));
+  const y0 = two ? 324 : 348;
+  const lines = b.t.map((l, i) => `<text x="150" y="${Math.round(y0 + i * fs * 1.08)}" class="ct" font-size="${fs}">${esc(l)}</text>`).join("");
+  const acc = b.a === "sun" ? `<circle cx="${b.ax}" cy="${b.ay}" r="70" class="pr"/>`
+    : `<path d="M-10 ${b.ay + 46}L310 ${b.ay - 54}V${b.ay - 14}L-10 ${b.ay + 86}Z" class="pr"/>`;
+  const gw = wid(b.g[0]) * 15 + 26;
+  return `<div class="cover ${b.p}" style="--x:50%;--y:43%"><svg viewBox="0 0 300 400" role="img" aria-label="ปก ${esc(b.th)}">${acc}<g transform="translate(150 166)">${M[b.m]}</g><rect x="14" y="14" width="${gw}" height="30" class="pk"/><text x="27" y="35" class="cg">${esc(b.g[0])}</text><rect x="0" y="286" width="300" height="114" class="pk"/>${lines}<text x="150" y="388" class="ce">${esc(b.en.length > 34 ? b.en.slice(0, 32) + "…" : b.en)}</text></svg></div>`;
+}
+const bm = `<svg viewBox="0 0 20 24" aria-hidden="true"><path d="M3 2h14v20l-7-6-7 6z"/></svg>`;
+
+function match(b) {
+  if (st.g === "ที่บันทึกไว้" && !saved.includes(b.id)) return false;
+  if (st.g !== "ทั้งหมด" && st.g !== "ที่บันทึกไว้" && !b.g.includes(st.g)) return false;
+  const q = st.q.trim().toLowerCase();
+  if (!q) return true;
+  const hay = [b.th, b.en, b.au, b.aen, b.c, b.g.join(" "), String(b.y)].join(" ").toLowerCase();
+  return q.split(/\s+/).every(w => hay.includes(w));
+}
+
+function render() {
+  shown = BOOKS.filter(match);
+  const cmp = { th: (a, b) => a.th.localeCompare(b.th, "th"), old: (a, b) => a.y - b.y, new: (a, b) => b.y - a.y }[st.sort];
+  shown.sort(cmp);
+  $("#grid").innerHTML = shown.map(b => `<article class="card"><button class="open" type="button" data-id="${b.id}" aria-label="ดูรายละเอียด ${esc(b.th)}">${cover(b)}</button><button class="mark" type="button" data-id="${b.id}" aria-pressed="${saved.includes(b.id)}" aria-label="บันทึก ${esc(b.th)} ไว้อ่าน">${bm}</button><h3>${esc(b.th)}</h3><p>${esc(b.au)} · ${esc(yr(b))}</p><div class="tags">${b.g.map(g => `<span class="tag">${esc(g)}</span>`).join("")}</div></article>`).join("");
+  const n = shown.length;
+  $("#count").textContent = st.q.trim() ? `พบ ${n} เล่ม จากคำว่า “${st.q.trim()}”` : `แสดง ${n} เล่ม`;
+  $("#empty").style.display = n ? "none" : "block";
+  $("#emptyMsg").textContent = st.g === "ที่บันทึกไว้" && !st.q.trim() ? "ยังไม่ได้บันทึกเล่มไหนไว้เลย" : "ไม่เจอเล่มที่ตรงกับที่ค้นหา ลองคำอื่นดูนะ";
+  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.g === st.g)));
+}
+
+function chips() {
+  $("#chips").innerHTML = GENRES.map(g => `<button class="chip${g === "ที่บันทึกไว้" ? " saved" : ""}" type="button" data-g="${g}" aria-pressed="${g === st.g}">${g}</button>`).join("");
+}
+
+function links(b) {
+  const w = `<a href="https://en.wikipedia.org/wiki/${b.wiki}" target="_blank" rel="noopener">อ่านเกี่ยวกับเล่มนี้ (Wikipedia)</a>`;
+  const g = b.gut ? `<a href="https://www.gutenberg.org/ebooks/search/?query=${encodeURIComponent(b.gut)}" target="_blank" rel="noopener">หาฉบับอ่านฟรี (Project Gutenberg)</a>` : "";
+  return w + g;
+}
+
+function showPick(b) {
+  pick = b;
+  $("#pickCover").innerHTML = cover(b);
+  $("#pTitle").textContent = b.th;
+  $("#pMeta").textContent = `${b.en} · ${b.au} · ${yr(b)} · ${b.c}`;
+  $("#pSyn").textContent = b.s;
+  $("#pWhy").innerHTML = `<strong>ทำไมน่าอ่าน</strong><br>${esc(b.w)}`;
+}
+
+const dlg = $("#dlg");
+function openB(b, setHash) {
+  cur = b;
+  $("#dCover").innerHTML = cover(b);
+  $("#dMeta").textContent = `${b.g.join(" · ")} · ${yr(b)} · ${b.c}`;
+  $("#dTitle").textContent = b.th;
+  $("#dEn").textContent = `${b.en} — ${b.au} (${b.aen})`;
+  $("#dSyn").textContent = b.s;
+  $("#dWhy").textContent = b.w;
+  $("#dLinks").innerHTML = links(b);
+  const on = saved.includes(b.id);
+  $("#save").setAttribute("aria-pressed", String(on));
+  $("#save").textContent = on ? "บันทึกแล้ว" : "บันทึกไว้อ่าน";
+  if (!dlg.open) dlg.showModal();
+  if (setHash && location.hash !== "#book-" + b.id) location.hash = "book-" + b.id;
+}
+function step(d) {
+  const list = shown.length ? shown : BOOKS;
+  let i = list.indexOf(cur); if (i < 0) i = 0;
+  openB(list[(i + d + list.length) % list.length], true);
+}
+function toggle(id) {
+  saved = saved.includes(id) ? saved.filter(x => x !== id) : saved.concat(id);
+  keep(); render();
+  if (cur && dlg.open && cur.id === id) openB(cur, false);
+}
+function fromHash() {
+  const h = location.hash.slice(1);
+  if (h.startsWith("book-")) { const b = BOOKS.find(x => x.id === h.slice(5)); if (b && !(dlg.open && cur === b)) openB(b, false); }
+  else if (dlg.open) dlg.close();
+}
+
+$("#sform").addEventListener("submit", e => { e.preventDefault(); st.q = $("#q").value; render(); $("#shelf").scrollIntoView(); });
+$("#q").addEventListener("input", e => { st.q = e.target.value; render(); });
+$("#sort").addEventListener("change", e => { st.sort = e.target.value; render(); });
+$("#chips").addEventListener("click", e => { const c = e.target.closest(".chip"); if (c) { st.g = c.dataset.g; render(); } });
+$("#grid").addEventListener("click", e => {
+  const m = e.target.closest(".mark"); if (m) { toggle(m.dataset.id); return; }
+  const o = e.target.closest(".open"); if (o) openB(BOOKS.find(b => b.id === o.dataset.id), true);
+});
+$("#clear").addEventListener("click", () => { st.q = ""; st.g = "ทั้งหมด"; $("#q").value = ""; render(); $("#q").focus(); });
+$("#reroll").addEventListener("click", () => { const rest = BOOKS.filter(b => b !== pick); showPick(rest[Math.floor(Math.random() * rest.length)]); });
+$("#pOpen").addEventListener("click", () => openB(pick, true));
+$("#prev").addEventListener("click", () => step(-1));
+$("#next").addEventListener("click", () => step(1));
+$("#save").addEventListener("click", () => cur && toggle(cur.id));
+$("#close").addEventListener("click", () => dlg.close());
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+dlg.addEventListener("close", () => { if (location.hash.startsWith("#book-")) { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) { location.hash = "shelf"; } } });
+addEventListener("keydown", e => {
+  if (dlg.open) { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); return; }
+  if (e.key === "/" && document.activeElement !== $("#q")) { e.preventDefault(); $("#q").focus(); }
+});
+addEventListener("hashchange", fromHash);
+addEventListener("claude:export", e => e.detail.setRows("#grid", shown.map(b => ({ "ชื่อไทย": b.th, "ชื่อเดิม": b.en, "ผู้แต่ง": `${b.au} (${b.aen})`, "ปี": yr(b), "ประเทศ": b.c, "แนว": b.g.join(", "), "เรื่องย่อ": b.s, "บันทึกไว้": saved.includes(b.id) ? "ใช่" : "", "ลิงก์": "https://en.wikipedia.org/wiki/" + b.wiki }))));
+
+// ข้อมูลโครงสร้างให้เครื่องมือค้นหา (Google ฯลฯ) อ่านรายการหนังสือได้
+const ld = document.createElement("script"); ld.type = "application/ld+json";
+ld.textContent = JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", name: "ชั้นหนังสือหมึกดำ", itemListElement: BOOKS.map((b, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Book", name: b.en, alternateName: b.th, author: { "@type": "Person", name: b.aen }, datePublished: String(b.y), genre: b.g, description: b.s, sameAs: "https://en.wikipedia.org/wiki/" + b.wiki } })) });
+document.head.appendChild(ld);
+
+chips(); render(); showPick(pick); fromHash();
+}
+</script>
+</body>
+</html>
